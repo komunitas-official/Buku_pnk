@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNK - Perlindungan Nusantara Komunitas</title>
+    <style>
+        /* --- CSS INTERNAL --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #1a5276;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #e67e22;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(26, 82, 118, 0.9), rgba(26, 82, 118, 0.9)), 
+                        url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 120px 20px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        section {
+            padding: 60px 10%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1a5276;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #e67e22;
+            margin: 10px auto;
+        }
+
+        .objective-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: #fff;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #e67e22;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+        }
+
+        table th, table td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        table th {
+            background-color: #1a5276;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .status-badge {
+            background: #27ae60;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .form-container {
+            background: #f4f4f4;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        button {
+            background: #e67e22;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d35400;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            nav { flex-direction: column; }
+            nav ul { margin-top: 15px; }
+            nav ul li { margin: 0 10px; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">PNK NUSANTARA</div>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tujuan</a></li>
+                <li><a href="#directory">Buku Alamat</a></li>
+                <li><a href="#contact">Daftar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="home" class="hero">
+        <h1>Perlindungan Nusantara Komunitas</h1>
+        <p>Membangun benteng pertahanan dan ruang tumbuh bagi komunitas baru di Indonesia.</p>
+    </div>
+
+    <section id="about">
+        <h2>Visi & Tujuan</h2>
+        <div class="objective-cards">
+            <div class="card">
+                <h3>🛡️ Perlindungan Anggota</h3>
+                <p>Menjamin keamanan privasi data dan memberikan bantuan advokasi bagi komunitas yang terdaftar.</p>
+            </div>
+            <div class="card">
+                <h3>🌱 Pembinaan Komunitas</h3>
+                <p>Edukasi tata kelola organisasi agar komunitas baru dapat berkembang secara sehat dan mandiri.</p>
+            </div>
+            <div class="card)
+                <h3>🤝 Jaringan Nasional</h3>
+                <p>Menghubungkan komunitas lokal ke skala nasional untuk kolaborasi strategis di seluruh Nusantara.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="directory">
+        <h2>Buku Alamat Terverifikasi</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama Komunitas</th>
+                        <th>Wilayah</th>
+                        <th>Sektor</th>
+                        <th>Status PNK</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tunas Hijau Borneo</td>
+                        <td>Kalimantan Timur</td>
+                        <td>Lingkungan</td>
+                        <td><span class="status-badge">Terverifikasi</span></td>
+                    </tr>
+                    <tr>
+                        <td>Sobat UMKM Maluku</td>
+                        <td>Ambon</td>
+                        <td>Ekonomi Kreatif</td>
+                        <td><span class="status-badge">Terverifikasi</span></td>
+                    </tr>
+                    <tr>
+                        <td>Relawan Literasi Papua</td>
+                        <td>Jayapura</td>
+                        <td>Pendidikan</td>
+                        <td><span class="status-badge">Terverifikasi</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
